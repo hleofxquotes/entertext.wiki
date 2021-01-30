@@ -16,7 +16,7 @@ And this tool shows that whatever the 'paste' restriction is trying to prevent c
 This tool will let you copy-and-paste your long password to the import brokerage login screen in three steps
 
 * in Turbotax, navigate to the import brokerage login screen where it prompts you to enter your brokerage login and password. Enter your login, then move the cursor to the password entry field.
-* in this tool, copy-and-paste your long password to the "Text" text entry field.
+* in this tool, copy-and-paste your long password to the "Text" text entry field. (Notes: leave the value for "Window Title" as-is. The code uses that value to find the TurboTax window).
 * then click the button "Enter text" to transfer the text to TurboTax
 
 [[images/img01.png  | width=600px | alt=img01]]
@@ -66,6 +66,15 @@ A. The best way is to examine the source code and build the tool yourself
     * Java JDK: https://adoptopenjdk.net/
     * Maven: https://maven.apache.org/index.html
 
+Q. Can I test this without TurboTax?
+
+A. Sure
+
+* Start up "Notepad" (notes that the title of the window is "Untitled ...". Click on Notepad window so that it will have focus.
+* In 'entertext' window
+    * Set value for "Window Title" to "untitled" (Notes: all lower cases)
+    * Set value for "Text" to "Hello World!"
+    * Click on "Enter Text" button. You should see "Hello Worlds" is added to Notepad.
 
 ## See also
 * https://ttlc.intuit.com/community/taxes/discussion/re-why-can-t-i-copy-paste-passwords-into-the-import-brokerage-logon-screen/01/1148599/highlight/true
