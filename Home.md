@@ -19,6 +19,9 @@ This tool will let you copy-and-paste your long password to the import brokerage
 * in this tool, copy-and-paste your long password to the "Text" text entry field.
 * then click the button "Enter text" to transfer the text to TurboTax
 
+[[images/img01.png  | width=600px | alt=img01]]
+
+
 Source is available at https://github.com/hleofxquotes/entertext if you want to inspect the code or build the tool yourself. To build you will need Java JDK and Maven installed.
 
 ## Download
