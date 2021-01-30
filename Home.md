@@ -1,5 +1,7 @@
 # entertext
 
+This tool works only on Windows.
+
 This is a simple tool to work-around around the asinine restriction on TurboTax that restrict copy-and-paste to the password field in the import brokerage login screen. I will claim that this restriction does NOT improve security. In fact, it will make it worse and will lead to
 
 * User temporarily change the password to a simpler/shorter string.
