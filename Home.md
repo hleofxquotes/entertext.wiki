@@ -44,7 +44,6 @@ For *.msi version
 * Double-click on the *.msi file (for example: entertext-1.0.0.msi) to install.
 * After installation is completed, a new icon will be created on the desktop. Double-click on the entertext icon to start
 
-
 ## See also
 * https://ttlc.intuit.com/community/taxes/discussion/re-why-can-t-i-copy-paste-passwords-into-the-import-brokerage-logon-screen/01/1148599/highlight/true
 * https://ttlc.intuit.com/community/taxes/discussion/stupid-security/01/2047
