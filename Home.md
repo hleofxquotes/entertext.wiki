@@ -1,6 +1,17 @@
 # entertext
 
-This is a simple tool to work-around around the asinine restriction on TurboTax that restrict copy-and-paste to the password field in the import brokerage login screen.
+This is a simple tool to work-around around the asinine restriction on TurboTax that restrict copy-and-paste to the password field in the import brokerage login screen. This restriction does NOT improve security. In fact, it will make it worse and will lead to
+
+* User temporarily change the password to a simpler/shorter string.
+* and will cause user frustration (imagining having to type blindly 64 random characters that just echoing '*****'. If user makes a mistake, how does s/he figure out which is the bad charaters?)
+
+The  [NIST Digital Identity guideline](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf) called this out
+```
+Verifiers SHOULD permit claimants to use “paste” functionality when entering a memorized
+secret. This facilitates the use of password managers, which are widely used and in many cases
+increase the likelihood that users will choose stronger memorized secrets.
+```
+And this tool shows that whatever that restriction is trying to prevent can be defeated programmatically.
 
 This tool will let you copy-and-paste your long password to the import brokerage login screen in two steps
 
