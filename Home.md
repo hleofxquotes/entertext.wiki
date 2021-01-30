@@ -44,6 +44,25 @@ For *.msi version
 * Double-click on the *.msi file (for example: entertext-1.0.0.msi) to install.
 * After installation is completed, a new icon will be created on the desktop. Double-click on the entertext icon to start
 
+## FAQ
+
+Q. Does this tool make network connection? save data to local disk?
+
+A. This tool
+
+* does NOT make external network connection
+* does NOT access local disk (no reading, no writing)
+
+Q. How do I know it does not something nefarious?
+
+A. The best way is to examine the source code and build the tool yourself
+
+* Source code: https://github.com/hleofxquotes/entertext
+* Requirements
+    * Java JDK: https://adoptopenjdk.net/
+    * Maven: https://maven.apache.org/index.html
+
+
 ## See also
 * https://ttlc.intuit.com/community/taxes/discussion/re-why-can-t-i-copy-paste-passwords-into-the-import-brokerage-logon-screen/01/1148599/highlight/true
 * https://ttlc.intuit.com/community/taxes/discussion/stupid-security/01/2047
