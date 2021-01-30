@@ -82,6 +82,7 @@ A. Sure
 
 ## See also
 * https://ttlc.intuit.com/community/taxes/discussion/re-why-can-t-i-copy-paste-passwords-into-the-import-brokerage-logon-screen/01/1148599/highlight/true
+* https://ttlc.intuit.com/community/taxes/discussion/who-decided-i-can-t-paste-the-password-when-downloading-from-a-financial-institution/00/1308566
 * https://ttlc.intuit.com/community/taxes/discussion/stupid-security/01/2047
 * https://www.bogleheads.org/forum/viewtopic.php?t=186221
 * https://groups.google.com/g/alt.comp.software.financial.quicken/c/j_CDiXE7JLk
