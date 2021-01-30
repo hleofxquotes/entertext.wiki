@@ -28,6 +28,8 @@ Source is available at https://github.com/hleofxquotes/entertext if you want to 
 
 ## Download
 
+This tool works only on Windows.
+
 Download from the [Releases page](https://github.com/hleofxquotes/entertext/releases). There are two versions
 
 * If you already have Java installed, you can download the *.zip version (smaller download).
