@@ -11,7 +11,7 @@ Verifiers SHOULD permit claimants to use “paste” functionality when entering
 secret. This facilitates the use of password managers, which are widely used and in many cases
 increase the likelihood that users will choose stronger memorized secrets.
 ```
-And this tool shows that whatever that restriction is trying to prevent can be defeated programmatically.
+And this tool shows that whatever the 'paste' restriction is trying to prevent can be defeated programmatically.
 
 This tool will let you copy-and-paste your long password to the import brokerage login screen in two steps
 
