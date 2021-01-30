@@ -13,10 +13,11 @@ increase the likelihood that users will choose stronger memorized secrets.
 ```
 And this tool shows that whatever the 'paste' restriction is trying to prevent can be defeated programmatically.
 
-This tool will let you copy-and-paste your long password to the import brokerage login screen in two steps
+This tool will let you copy-and-paste your long password to the import brokerage login screen in three steps
 
-* copy-and-paste to a text entry field in this tool
-* click a button to transfer the text to TurboTax
+* in Turbotax, navigate to the import brokerage login screen where it prompts you to enter your brokerage login and password. Enter your login, then move the cursor to the password entry field.
+* in this tool, copy-and-paste your long password to the "Text" text entry field.
+* then click the button "Enter text" to transfer the text to TurboTax
 
 Source is available at https://github.com/hleofxquotes/entertext if you want to inspect the code or build the tool yourself. To build you will need Java JDK and Maven installed.
 
