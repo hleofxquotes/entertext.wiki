@@ -1,6 +1,13 @@
 # entertext
 
-This is a simple tool to work-around around the asinine restriction on TurboTax that restrict cut-and-paste to the password field in the import brokerage login screen.
+This is a simple tool to work-around around the asinine restriction on TurboTax that restrict copy-and-paste to the password field in the import brokerage login screen.
+
+This tool will let you copy-and-paste your long password to the import brokerage login screen in two steps
+
+* copy-and-paste to a text entry field in this tool
+* click a button to transfer the text to TurboTax
+
+Source is available at https://github.com/hleofxquotes/entertext if you want to inspect the code or build the tool yourself. To build you will need Java JDK and Maven installed.
 
 ## Download
 
@@ -9,7 +16,7 @@ Download from the [Releases page](https://github.com/hleofxquotes/entertext/rele
 * If you already have Java installed, you can download the *.zip version (smaller download).
 * If you do not have Java installed, you can download the *.msi version (installer with included Java JVM)
 
-## Intall
+## Install
 
 For *.zip version
 
